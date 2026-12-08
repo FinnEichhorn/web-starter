@@ -1,0 +1,12 @@
+{
+  "name": "My App",
+  "short_name": "My App",
+  "description": "A short description of the app.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f4ef",
+  "theme_color": "#f6f4ef",
+  "icons": [{ "src": "icons/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
